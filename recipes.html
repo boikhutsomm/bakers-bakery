@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baking Recipes</title>
+    <style>
+        body { background: #FFF5F8; font-size: 20px; padding: 20px; max-width: 900px; margin: 0 auto; text-align: center; }
+        nav a { padding: 8px 14px; border-radius: 10px; text-decoration: none; color: #3D1F33; }
+        nav a.active {background: #B0569A; color: white; }
+
+        .cards { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+        .card {
+            background: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 20px;
+            text-decoration: none;
+            color: #3D1F33;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0, 1);
+        }
+        .card:hover { transform: scale(1.05);}
+        .card h2 { color: #B0569A;}
+        .card img { width: 100%; border-radius: 15px;}
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="bakers-bakings.html">About</a>
+        <a href="types.html">Types</a>
+        <a href="recipes.html" class="active">Recipes</a>
+    </nav>
+    <style>
+        body {
+            font-family: Times New Roman;
+            background-color: rgb(240, 240, 135);
+        }
+        h1 {
+            color: rgb(255, 136, 0);
+        }
+        h2{
+            color: black;
+            margin: 60px;
+        }
+        h3 {
+            color: rgb(255, 196, 0)
+        }
+        .recipe-box{
+            background: azure;
+            padding: 30px;
+            margin-bottom: 60px;
+            max-width: 650px;
+            border-radius: 13px;
+        }
+    </style>
+    <h1>Baking Recipes</h1>
+    <p>Pick what you want to bake today.</p>
+
+    <div class="cards"> 
+        <a href="Cakes.html" class="card">
+            <h2>Cakes</h2>
+            <p>Carrot, Vanilla Sponge, Chocolate, Red Velvet</p>
+            <b>View Cakes -></b>
+        </a>
+
+
+        <a href="cupcakes.html" class="card">
+            <h2>Cupcakes</h2>
+            <p>Chocolate, Vanilla</p>
+            <b>View Cupcakes</b>
+        </a>
+        
+        
+
+        <a href="rolls.html" class="card">
+            <h2>Rolls</h2>
+            <p>Cinnamon rolls, Swiss Rolls</p>
+            <b>View Rolls -></b>
+        </a>
+
+    </div>
+</body>
+</html>
